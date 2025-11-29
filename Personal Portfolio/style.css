@@ -1,0 +1,128 @@
+.gat{
+    display:flex;
+    justify-content:space-between;
+    background-color:#0a2540;
+    align-items:center;
+    padding:20px;
+
+
+}
+
+.gat p{
+    color:#0a2540;
+}
+.nav ul{
+    display:flex;
+    list-style:none;
+    gap:20px;
+
+}
+body{
+    margin:0;
+    padding:0;
+    line-height:1.6;
+    
+}
+.nav a{
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+
+}
+.nav a:hover{
+    color:#0077ff;
+}
+.about{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    padding:70px;
+
+}
+.about-me{
+    width:600px;
+}
+.profile-image>img{
+    height:250px;
+    width:250px;
+    object-fit:cover;
+    border-radius:50%;
+    box-shadow:0 4px 12px(0,0,0,0.2);
+}
+#about{
+    background-color:#f9f9fb;
+}
+.kills img{
+    height:100px;
+    width:100px;
+    margin:0;
+}
+.kills>div{
+    background-color:#f9f9fb;
+    text-align:center;
+    padding:20px;
+    border-radius:15%;
+    transition:0.3s;
+
+
+}
+.kills{
+    display:flex;
+    justify-content:center;
+    padding:30px;
+    gap:100px;
+    text-align:center;
+
+}
+#skills{
+    text-align:center;
+}
+.kills>div:hover{
+    background-color:cornflowerblue;
+    transform:translatey(-15px);
+}
+#projects a{
+    text-decoration:none;
+    color:#0077ff;
+}
+#projects{
+    padding:40px;
+    background-color:#f9f9fb;
+}
+.rests{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:50px;
+
+}
+#interests{
+    padding:80px;
+}
+.rests>div{
+    background-color:#f9f9fb;
+    padding:10px;
+    border-radius:15%;
+    transition:0.3s;
+}
+.rests>div:hover{
+
+    background-color:cornflowerblue;
+    transform:translateY(-10px);
+
+}
+#contacts{
+    text-align:center;
+    background-color:#f9f9fb;
+    padding:20px;
+}
+#contacts a{
+    text-decoration:none;
+    color:#0077ff;
+}
+#footer{
+    background-color:#0a2540;
+    padding:20px;
+    text-align:center;
+    color:#f9f9fb;
+}
