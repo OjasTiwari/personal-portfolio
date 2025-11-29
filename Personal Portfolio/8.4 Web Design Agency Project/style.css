@@ -1,0 +1,54 @@
+body{
+  margin: 50px 50px 0px 50px;
+  font-family:"poppins",sans-sarif;
+}
+.left{
+  width:45%;
+  float:left;
+  text-align:justify;
+}
+.right{
+  width:45%;
+  float:right;
+  text-align:justify;
+
+}
+.tile-image{
+  width:300px;
+  height:200px;
+  float:left;
+  margin-right:50px;
+
+}
+footer{
+  clear:both;
+  text-align:right;
+  color:midnightblue;
+}
+h1{
+  font-size:5rem;
+  
+}
+
+@media(max-width:600px){
+  h1{
+    font-size:2rem;
+    text-align:center;
+  }
+  .logo{
+    width:100%;
+  }
+  .card{
+    width:100%;
+    clear:both;
+    display:block;
+    float:none;
+    text-align:justify;
+
+
+  }
+
+  .tile-image{
+    width:100%;
+  }
+}
